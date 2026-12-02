@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Small wings, long distances.",
-  description: "HIMICOS — How I Make Ideas Come Out Slowly",
+  description: "HIMICOS — Honest Ideas, Made Into Code, Open Source",
 };
 
 export default function RootLayout({

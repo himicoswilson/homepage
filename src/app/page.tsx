@@ -5,7 +5,7 @@ import {flushSync} from "react-dom";
 import Script from "next/script";
 import AsciiVideo from "@/app/components/AsciiVideo";
 
-const sentence = "How I Make Ideas Come Out Slowly";
+const sentence = "Honest Ideas, Made Into Code, Open Source";
 const words = sentence.split(" ");
 
 // ---------------- 缓动 ----------------
